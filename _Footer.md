@@ -1,0 +1,1 @@
+Check routes @ [Routes](https://github.com/SKE19/SKE19-API/wiki/Routes)
