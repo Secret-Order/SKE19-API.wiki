@@ -35,12 +35,19 @@ Lists all students in SKE19, with English/Thai names, Email and Instagram ID.
 }
 ```
 
-## `student/:id`
-Returns information of a specific student with student ID as query.
+## `student`
+Returns information of a specific student with student ID in a json body.
 
-Returns `404` when no student of the `:id` is found.
+**Body:**
+```json
+{
+   "studentId": ""
+}
+```
 
-Returns `500` when no `:id` is provided.
+Returns `404` when no student of the `studentId` is found.
+
+Returns `500` when no `studentId` is provided.
 
 **Sample Output:**
 ```json
@@ -54,3 +61,12 @@ Returns `500` when no `:id` is provided.
    "email": "",
    "instagram": ""
 }
+```
+
+---
+
+
+# Discord
+All routes require a token from `auth`. Be sure to put the token in header `Authorization`!
+
+*\- Be right back*
